@@ -1,0 +1,84 @@
+{
+  "model_name": "LogisticRegression",
+  "sklearn_version": "1.7.2",
+  "features": [
+    "alcohol",
+    "malic_acid",
+    "ash",
+    "alcalinity_of_ash",
+    "magnesium",
+    "total_phenols",
+    "flavanoids",
+    "nonflavanoid_phenols",
+    "proanthocyanins",
+    "color_intensity",
+    "hue",
+    "od280/od315_of_diluted_wines",
+    "proline"
+  ],
+  "labels": [
+    "class_0",
+    "class_1",
+    "class_2"
+  ],
+  "feature_ranges": {
+    "min": {
+      "alcohol": 11.03,
+      "malic_acid": 0.74,
+      "ash": 1.36,
+      "alcalinity_of_ash": 10.6,
+      "magnesium": 70.0,
+      "total_phenols": 0.98,
+      "flavanoids": 0.34,
+      "nonflavanoid_phenols": 0.13,
+      "proanthocyanins": 0.42,
+      "color_intensity": 1.28,
+      "hue": 0.48,
+      "od280/od315_of_diluted_wines": 1.27,
+      "proline": 278.0
+    },
+    "max": {
+      "alcohol": 14.83,
+      "malic_acid": 5.8,
+      "ash": 3.22,
+      "alcalinity_of_ash": 30.0,
+      "magnesium": 162.0,
+      "total_phenols": 3.88,
+      "flavanoids": 3.74,
+      "nonflavanoid_phenols": 0.63,
+      "proanthocyanins": 3.58,
+      "color_intensity": 13.0,
+      "hue": 1.71,
+      "od280/od315_of_diluted_wines": 3.92,
+      "proline": 1515.0
+    }
+  },
+  "primary_metric": "f1_macro",
+  "cv_results": [
+    {
+      "name": "LogisticRegression",
+      "mean": 0.9796369712159185,
+      "std": 0.027282763728174786,
+      "cv_seconds": 0.148
+    },
+    {
+      "name": "RandomForest",
+      "mean": 0.9789226855016329,
+      "std": 0.028548411231649046,
+      "cv_seconds": 1.368
+    }
+  ],
+  "test_metrics": {
+    "accuracy": 0.9722222222222222,
+    "precision_macro": 0.9777777777777779,
+    "recall_macro": 0.9666666666666667,
+    "f1_macro": 0.9709618874773139
+  },
+  "train_size": 142,
+  "test_size": 36,
+  "fit_seconds": 0.019,
+  "model_size_kb": 2.7,
+  "trained_at": "2026-11-29T21:13:30.885527+00:00",
+  "git_commit": "e580a51",
+  "sha256": "5e7a2e26058fb905d88af95f1e9f2835aa1e08d9d0d4097d04a236d2a14413a7"
+}
