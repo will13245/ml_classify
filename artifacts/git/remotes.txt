@@ -1,0 +1,4 @@
+﻿origin	https://github.com/will13245/ml_classify.git (fetch)
+origin	https://github.com/will13245/ml_classify.git (push)
+upstream	https://github.com/scikit-learn/scikit-learn.git (fetch)
+upstream	https://github.com/scikit-learn/scikit-learn.git (push)

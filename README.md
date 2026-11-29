@@ -125,8 +125,16 @@ python -m pytest -q
 - 模型卡见 `model_card.md`。
 - Git 过程证据见 `docs/个人开发过程与Git证据.md`。
 
+## 实测结果
+
+- 交叉验证（5 折，macro-F1）：Logistic Regression `0.9796 ± 0.0273`，Random Forest `0.9789 ± 0.0285`。
+- 选定模型：Logistic Regression（精度相当，耗时约 1/9，模型 2.7 KB vs 418.6 KB）。
+- 最终测试集（仅评价一次）：Accuracy `0.9722`、macro Precision `0.9778`、macro Recall `0.9667`、macro F1 `0.9710`。
+- 测试：`24 passed`。
+- 证据文件：`artifacts/tests/model_comparison.json`、`artifacts/tests/threshold_evidence.json`、`artifacts/tests/pytest.log`、`artifacts/figures/confusion_matrix.png`。
+
 ## 已知限制
 
 - 仅在普通 CPU 电脑运行，不依赖 GPU 或 Jupyter。
 - 模型与数据为课程演示用途，不用于真实生产决策。
-- [待训练后补充] 实际指标、混淆矩阵图与测试通过数以 `artifacts/` 中的运行证据为准。
+- 训练数据仅 178 条，分布外输入仅做越界提示，未实现真正的漂移检测。
