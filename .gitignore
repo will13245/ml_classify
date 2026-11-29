@@ -1,0 +1,22 @@
+# 环境变量与密钥（绝不入库）
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 日志与运行产物
+*.log
+artifacts/run/
+
+# 系统
+.DS_Store
+Thumbs.db
