@@ -1,0 +1,6 @@
+﻿* 0bf11fa (HEAD -> feature/model-application) docs: add model card and record measured results with git evidence
+* 44cc1c3 chore: track locked requirements, model artifacts and test evidence
+* 4635305 test: add 24 pytest cases for data, pipeline, app and threshold
+* 933505c feat(app): add streamlit inference UI with schema validation and threshold control
+* 2f8b22b feat(train): add wine baseline with leak-free pipeline and two-model comparison
+* e580a51 chore: initialize project scaffold with docs templates
